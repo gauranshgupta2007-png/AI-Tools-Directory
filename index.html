@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Makes it responsive on mobile -->
+    <title>AI Tools Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">  <!-- Loads Google Fonts faster -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">  <!-- Clean, modern font -->
+    <link rel="stylesheet" href="styles.css">  <!-- Links to your CSS file -->
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">AI Tools Directory</h1>  <!-- Site title in nav -->
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>  <!-- Dark/light mode button -->
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h2 class="hero-title">Discover the Best AI Tools</h2>
+            <p class="hero-subtitle">Explore tools for writing, coding, design, video, and productivity. Search and filter to find what you need.</p>
+        </div>
+    </section>
+
+    <!-- Search and Categories Section -->
+    <section class="search-section">
+        <div class="container">
+            <input type="text" id="search-bar" placeholder="Search by tool name or category..." class="search-bar">  <!-- Search input -->
+            <div class="categories">
+                <button class="category-btn active" data-category="all">All</button>  <!-- Category buttons -->
+                <button class="category-btn" data-category="Writing">Writing</button>
+                <button class="category-btn" data-category="Coding">Coding</button>
+                <button class="category-btn" data-category="Design">Design</button>
+                <button class="category-btn" data-category="Video">Video</button>
+                <button class="category-btn" data-category="Productivity">Productivity</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Grid -->
+    <section class="tools-section">
+        <div class="container">
+            <div id="tools-grid" class="tools-grid">
+                <!-- Tool cards will be added here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2023 AI Tools Directory. Built for students by students.</p>  <!-- Copyright text -->
+    </footer>
+
+    <script src="script.js"></script>  <!-- Links to your JavaScript file -->
+</body>
+</html>

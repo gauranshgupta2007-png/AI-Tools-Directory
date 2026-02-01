@@ -1,0 +1,262 @@
+/* CSS Variables for Themes (Easy to Change) */
+:root {
+    --bg-color: #f8f9fa;  /* Light mode background */
+    --text-color: #333;   /* Light mode text */
+    --card-bg: #ffffff;   /* Card background */
+    --accent: #6366f1;    /* Blue accent for buttons */
+    --hover: #4f46e5;     /* Darker blue on hover */
+    --shadow: rgba(0, 0, 0, 0.1);  /* Subtle shadow */
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a1a2e;  /* Dark mode background */
+    --text-color: #e0e0e0; /* Dark mode text */
+    --card-bg: #16213e;   /* Dark card background */
+    --accent: #a855f7;    /* Purple accent for dark mode */
+    --hover: #9333ea;     /* Darker purple */
+    --shadow: rgba(0, 0, 0, 0.3); /* Stronger shadow */
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  /* Makes sizing easier */
+}
+
+body {
+    font-family: 'Inter', sans-serif;  /* Google Font for clean look */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;  /* Better readability */
+    transition: background-color 0.3s, color 0.3s;  /* Smooth theme switch */
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 10px var(--shadow);
+    position: sticky;  /* Stays at top when scrolling */
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;  /* Limits width for large screens */
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s;  /* Smooth hover */
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);  /* Grows on hover */
+}
+
+/* Hero Section */
+.hero {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, var(--accent), var(--hover));  /* Futuristic gradient */
+    color: white;
+}
+
+.hero-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Search and Categories */
+.search-section {
+    padding: 2rem;
+    background-color: var(--bg-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.search-bar {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s;
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;  /* Wraps on small screens */
+    gap: 0.5rem;
+}
+
+.category-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-btn.active {
+    background-color: var(--accent);
+    color: white;
+}
+
+.category-btn:hover {
+    background-color: var(--hover);
+    color: white;
+}
+
+/* Tools Grid */
+.tools-section {
+    padding: 2rem;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));  /* Responsive grid */
+    gap: 1.5rem;
+}
+
+.tool-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;  /* Smooth hover lift */
+    display: flex;
+    flex-direction: column;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);  /* Lifts card */
+    box-shadow: 0 8px 25px var(--shadow);
+}
+
+.tool-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.tool-description {
+    margin-bottom: 1rem;
+    flex-grow: 1;  /* Pushes button to bottom */
+}
+
+.tool-category {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.tool-badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.badge-free {
+    background-color: #10b981;  /* Green for free */
+    color: white;
+}
+
+.badge-paid {
+    background-color: #f59e0b;  /* Orange for paid */
+    color: white;
+}
+
+.visit-btn {
+    align-self: flex-start;  /* Aligns to left */
+    padding: 0.5rem 1rem;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.visit-btn:hover {
+    background-color: var(--hover);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--card-bg);
+    border-top: 1px solid #ddd;
+}
+
+/* Responsive Design (Mobile and Tablet) */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    .nav-container {
+        padding: 1rem;
+    }
+    .tools-grid {
+        grid-template-columns: 1fr;  /* Single column on mobile */
+    }
+    .categories {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 2rem 1rem;
+    }
+    .search-section {
+        padding: 1rem;
+    }
+    .tool-card {
+        padding: 1rem;
+    }
+}
